@@ -294,7 +294,7 @@ button {
   display: flex;
   align-items: center;
   gap: 10px;
-  font: 700 12px var(--mono);
+  font: 700 23px var(--mono);
   letter-spacing: -.04em;
 }
 .brand-icon {
@@ -352,6 +352,8 @@ button {
   padding: 30px 16px 18px;
   border-right: 1px solid var(--line);
   background: rgba(10,15,22,.65);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
 }
 .side-label {
   padding: 0 12px;
