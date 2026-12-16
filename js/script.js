@@ -7,43 +7,43 @@
 
 // 1. DATA ANGGOTA / TIM — ubah sesuai nama dan foto tim kamu.
 const PEOPLE = [
-  { name: "Nama Anggota 01", role: "HEAD OF DIVISION", note: "The one who keeps the pieces together.", image: "assets/images/team/anggota-01.jpg" },
-  { name: "Nama Anggota 02", role: "STAFF / CREATIVE", note: "Ideas, details, and a little bit of magic.", image: "assets/images/team/anggota-02.jpg" },
-  { name: "Nama Anggota 03", role: "STAFF / DEVELOPMENT", note: "Turning coffee into working features.", image: "assets/images/team/anggota-03.jpg" },
-  { name: "Nama Anggota 04", role: "STAFF / DESIGN", note: "Making every pixel count.", image: "assets/images/team/anggota-04.jpg" },
-  { name: "Nama Anggota 05", role: "STAFF / DOCUMENTATION", note: "Keeping every little moment alive.", image: "assets/images/team/anggota-05.jpg" },
-  { name: "Nama Anggota 06", role: "STAFF / MEDIA", note: "Capturing stories frame by frame.", image: "assets/images/team/anggota-06.jpg" },
-  { name: "Nama Anggota 07", role: "STAFF / RESEARCH", note: "Curiosity is always part of the process.", image: "assets/images/team/anggota-07.jpg" },
-  { name: "Nama Anggota 08", role: "STAFF / SUPPORT", note: "The quiet force behind the scenes.", image: "assets/images/team/anggota-08.jpg" }
+  { name: "Hanis Firgiansyah", role: "HEAD OF DIVISION", note: "The one who keeps the pieces together.", image: "assets/images/team/ITCcard_divtekno_kadiv.webp" },
+  { name: "Yudhistira Dwiki S", role: "STAFF / WEB PROJECT", note: "Always showing up, always getting things done.", image: "assets/images/team/ITCcard_divtekno_staff5.webp" },
+  { name: "Zidane Alam Fadillah", role: "STAFF / PPA", note: "Keeping the records neat, and the questions sharp.", image: "assets/images/team/ITCcard_divtekno_staff1.webp" },
+  { name: "Reva Hashifah K H", role: "STAFF / PPA", note: "Forever curious, never done learning.", image: "assets/images/team/ITCcard_divtekno_staff4.webp" },
+  { name: "Naufal Luqyana Athollah", role: "STAFF / ITC CLASS", note: "The reason there's never a dull moment.", image: "assets/images/team/ITCcard_divtekno_staff7.webp" },
+  { name: "Athaya Naurah Safa Dini", role: "STAFF / ITC CLASS", note: "Bringing warmth and bright energy to every room.", image: "assets/images/team/ITCcard_divtekno_staff6.webp" },
+  { name: "Anisa Rahmayani A", role: "STAFF / TTL", note: "Sharp mind, clean code, pure tech brilliance.", image: "assets/images/team/ITCcard_divtekno_staff3.webp" },
+  { name: "Alika Zahra Atalya", role: "STAFF / TTL", note: "Capturing every moment, one step ahead of the trends.", image: "assets/images/team/ITCcard_divtekno_staff2.webp" }
 ];
 
 // 2. DATA KEGIATAN / TIMELINE
 // Ubah photoCount sesuai jumlah foto yang tersedia untuk tiap kegiatan.
 // code "RAD100" + photoCount 3 => RAD101.webp, RAD102.webp, RAD103.webp.
 const ACTIVITIES = [
-  { name: "Temu Perdana & Bukber", month: "Feb", code: "TPB000", photoCount: 1 },
-  { name: "Radiv Pertama", month: "Feb", code: "RAD100", photoCount: 1 },
-  { name: "Musker", month: "Mar", code: "MKR000", photoCount: 1 },
-  { name: "Upgrading 1", month: "Apr", code: "UPG100", photoCount: 1 },
-  { name: "Studi Banding 1", month: "Mei", code: "STB100", photoCount: 1 },
-  { name: "PPA", month: "Mei", code: "PPA000", photoCount: 1 },
-  { name: "Sambang Pengurus 1", month: "Mei", code: "SMP100", photoCount: 1 },
-  { name: "Raplen 1", month: "Jun", code: "RAP100", photoCount: 1 },
-  { name: "Diesnatalis ITC", month: "Jun", code: "DNT000", photoCount: 1 },
-  { name: "VidPro", month: "Jun", code: "VID000", photoCount: 1 },
-  { name: "Foto Pengurus", month: "Jun", code: "FOP000", photoCount: 1 },
-  { name: "Monev", month: "Agu", code: "MON000", photoCount: 1 },
-  { name: "MEGO", month: "Sep", code: "MEG000", photoCount: 1 },
-  { name: "Sambang Pengurus 2", month: "Sep", code: "SMP200", photoCount: 1 },
-  { name: "Tetra", month: "Okt", code: "TET000", photoCount: 1 },
-  { name: "Raplen 2", month: "Okt", code: "RAP200", photoCount: 1 },
-  { name: "Upgrading 2", month: "Nov", code: "UPG200", photoCount: 1 },
-  { name: "Sambang Pengurus 3", month: "Nov", code: "SMP300", photoCount: 1 },
-  { name: "Studi Banding 2", month: "Nov", code: "STB200", photoCount: 1 },
-  { name: "TTL", month: "Nov", code: "TTL000", photoCount: 1 },
-  { name: "Radiv Terakhir", month: "Des", code: "RAD200", photoCount: 1 },
-  { name: "Foto Studio", month: "Des", code: "FOS000", photoCount: 1 },
-  { name: "Farewell", month: "Des", code: "FAR000", photoCount: 1 }
+  { name: "Temu Perdana & Bukber", month: "Feb", code: "TPB000", photoCount: 10 },
+  { name: "Radiv Pertama", month: "Feb", code: "RAD100", photoCount: 3 },
+  { name: "Musker", month: "Mar", code: "MKR000", photoCount: 3 },
+  { name: "Upgrading 1", month: "Apr", code: "UPG100", photoCount: 5 },
+  { name: "Studi Banding 1", month: "Mei", code: "STB100", photoCount: 5 },
+  { name: "PPA", month: "Mei", code: "PPA000", photoCount: 4 },
+  { name: "Sambang Pengurus 1", month: "Mei", code: "SMP100", photoCount: 4 },
+  { name: "Raplen 1", month: "Jun", code: "RAP100", photoCount: 6 },
+  { name: "Diesnatalis ITC", month: "Jun", code: "DNT000", photoCount: 5 },
+  { name: "VidPro", month: "Jun", code: "VID000", photoCount: 4 },
+  { name: "Foto Pengurus", month: "Jun", code: "FOP000", photoCount: 4 },
+  { name: "Monev", month: "Agu", code: "MON000", photoCount: 6 },
+  { name: "MEGO", month: "Sep", code: "MEG000", photoCount: 4 },
+  { name: "Sambang Pengurus 2", month: "Sep", code: "SMP200", photoCount: 6 },
+  { name: "Tetra", month: "Okt", code: "TET000", photoCount: 3 },
+  { name: "Raplen 2", month: "Okt", code: "RAP200", photoCount: 5 },
+  { name: "Upgrading 2", month: "Nov", code: "UPG200", photoCount: 10 },
+  { name: "Sambang Pengurus 3", month: "Nov", code: "SMP300", photoCount: 4 },
+  { name: "Studi Banding 2", month: "Nov", code: "STB200", photoCount: 3 },
+  { name: "TTL", month: "Nov", code: "TTL000", photoCount: 3 },
+  { name: "Radiv Terakhir", month: "Des", code: "RAD200", photoCount: 4 },
+  { name: "Foto Studio", month: "Des", code: "FOS000", photoCount: 10 },
+  { name: "Farewell", month: "Des", code: "FAR000", photoCount: 10 }
 ];
 
 const EVENT_IMAGE_FOLDER = "assets/images/events/";
