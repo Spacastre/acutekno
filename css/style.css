@@ -1224,16 +1224,15 @@ button {
     position: fixed;
     z-index: 29;
     top: 64px;
-    left: 0;
+    left: -320px;
     width: 245px;
     height: calc(100vh - 64px);
-    min-height: 0;
-    transform: translateX(-105%);
+    min-height: 0;  
     transition: transform .25s ease;
     box-shadow: 20px 0 50px #0008;
   }
   .sidebar.open {
-    transform: translateX(0);
+    left: 0;
   }
   .page-section {
     padding: 68px 28px;
